@@ -1,0 +1,5 @@
+body { font-family: sans-serif; text-align: center; background: #e8f4f8; }
+#board { display: grid; grid-template-columns: repeat(4, 70px); gap: 8px; justify-content: center; margin: 1rem 0; }
+.card { height: 70px; font-size: 1.8rem; border: 0; border-radius: 8px; background: #2d6a8f; color: white; cursor: pointer; }
+.card.up { background: white; color: black; }
+#reset { padding: .5rem 1.2rem; }
